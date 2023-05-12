@@ -1,8 +1,9 @@
 # Create the Database and Tables
 
-`
-(venv) paulhjwu@PAULWU:/c/users/paulwu/Desktop/ICT381/MyApp$ python
-Python 3.8.10 (default, Jun 22 2022, 20:18:18) 
+
+`(venv) paulhjwu@PAULWU:/c/users/paulwu/Desktop/ICT381/MyApp$ python`
+`Python 3.8.10 (default, Jun 22 2022, 20:18:18)`
+` 
 [GCC 9.4.0] on linux
 Type "help", "copyright", "credits" or "license" for more information.
 >>> from app import app
@@ -10,7 +11,8 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> with app.app_context():
 ...     db.create_all();
 ... 
->>> `
+>>>
+`
 
 # Migrate`
 
