@@ -1,5 +1,9 @@
 
 ***
+# Can watch the following YouTube Video, but it has assumed a database and the original table system has been created
+
+[This Video](https://www.youtube.com/watch?v=ca-Vj6kwK7M)
+
 # Create the Database and Tables
 
 ```
