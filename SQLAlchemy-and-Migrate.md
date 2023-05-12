@@ -23,6 +23,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 - flask shell (then follow what MySql folder README file to create record)
 - change the schema 
 - flask db init
+> - After this the migrations folder is created
 - flask db migrate -m "my first migration"
 - flask db upgrade
 
