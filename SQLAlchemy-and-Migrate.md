@@ -1,10 +1,17 @@
 
 ***
-# Can watch the following YouTube Video, but it has assumed a database and the original table system has been created
+##  Can watch the following YouTube Video, but it has assumed a database and the original table system has been created
 
 [This Video](https://www.youtube.com/watch?v=ca-Vj6kwK7M)
 
-# Create the Database and Tables
+## Namely, the following has been done: create the Database and original tables
+
+- Ensure SQL Server is started: sudo service mysql start
+- Use the following to create the database, as specified in the config statement, such as
+
+> ```
+> mysql://root:password@localhost/pythonflask
+> ```
 
 ```
 (venv) paulhjwu@PAULWU:/c/users/paulwu/Desktop/ICT381/MyApp$ python`
@@ -20,10 +27,9 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> quit()
 ```
 
-# Migrate`
+## Migrate`
 
-- Ensure SQL Server is started: sudo service mysql start
-- Use MySQL workbench to create the schema (database): pythonmigrate
+
 - flask shell (then follow what MySql folder README file to create record)
 - change the schema 
 - flask db init
