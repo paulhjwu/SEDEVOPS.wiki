@@ -13,7 +13,7 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> with app.app_context():
 ...     db.create_all();
 ... 
->>> quit
+>>> quit()
 ```
 
 # Migrate`
