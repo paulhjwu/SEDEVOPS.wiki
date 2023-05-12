@@ -7,31 +7,35 @@
 ## Namely, the following has been done: create the Database and original tables
 
 - Ensure SQL Server is started: sudo service mysql start
-- Use the following to create the database, as specified in the config statement, such as
+- Use the MySQL GUI (e.g., Table Plus) to create the database, as specified in the config statement, such as the "pythonflask" in the following
 
 > ```
 > mysql://root:password@localhost/pythonflask
 > ```
 
+- Then use the following python statements to create the tables
+
 ```
 (venv) paulhjwu@PAULWU:/c/users/paulwu/Desktop/ICT381/MyApp$ python`
 Python 3.8.10 (default, Jun 22 2022, 20:18:18)`
  
-[GCC 9.4.0] on linux
-Type "help", "copyright", "credits" or "license" for more information.
->>> from app import app
->>> from app import db
->>> with app.app_context():
-...     db.create_all();
-... 
->>> quit()
-```
+> [GCC 9.4.0] on linux
+> Type "help", "copyright", "credits" or "license" for more information.
+> >>> from app import app
+> >>> from app import db
+> >>> with app.app_context():
+> ...     db.create_all();
+> ... 
+> >>> quit()
+> ```
 
-## Migrate`
+## Use Flask Migrate to record the migration, intall Flask-Migrate, and add the following statemes
 
+> ```
+> from flask_migrate import Migrate
+> migrate = Migrate(app, db)
+> ```
 
-- flask shell (then follow what MySql folder README file to create record)
-- change the schema 
 - flask db init
 > - After this the migrations folder is created
 - flask db migrate -m "my first migration"
