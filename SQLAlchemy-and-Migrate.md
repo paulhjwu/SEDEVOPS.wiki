@@ -29,6 +29,35 @@
 > >>> quit()
 > ```
 
+## Or alternatively, you can use flask shell to accomplish the same thing, creating of tables, and even insert some records:
+
+> $ flask shell 
+>  
+> \>>> db.create_all() 
+> 
+> \>>> u = Employee("Paul Wu", "paulwu@abc.com")
+> 
+> \>>> db.session.add(u)
+> 
+> \>>> db.commit()
+> 
+> \>>> employee = Employee.query.all()
+> 
+> \>>> employee
+> 
+> \>>> k = employee[0]
+> 
+> \>>> print(k)
+> 
+> \>>> k.name = "John Woo"
+> 
+> \>>> db.session.commit(k)
+> 
+> \>>> db.session.delete(k)
+> 
+> \>>> db.commit()
+> 
+
 ## Use Flask Migrate to record the migration, intall Flask-Migrate, and add the following statemes
 
 > ```
