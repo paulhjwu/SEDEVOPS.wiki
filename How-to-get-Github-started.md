@@ -12,7 +12,7 @@ The authenticity of host 'github.com' can't be establish, remember to run:
 
 $ ssh -T git@github.com
 
-To authenticate it.
+To add github.com to the list of known hosts and so to authenticate it.
 
 ## When you have a empty folder at your local machine
 
