@@ -1,3 +1,7 @@
+##  Installing sourcetree
+
+https://www.sourcetreeapp.com/ 
+
 ##  How to setup git at your local machine
 
 Refer to this [chat](https://chat.openai.com/c/710b925f-ca71-4f9f-8301-5ac1172a4e42).
