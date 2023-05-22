@@ -6,6 +6,14 @@ https://www.sourcetreeapp.com/
 
 Refer to this [chat](https://chat.openai.com/c/710b925f-ca71-4f9f-8301-5ac1172a4e42).
 
+## If encountering error message such as:
+
+The authenticity of host 'github.com' can't be establish, remember to run:
+
+$ ssh -T git@github.com
+
+To authenticate it.
+
 ## When you have a empty folder at your local machine
 
 * echo "# first" >> README.md
