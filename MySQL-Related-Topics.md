@@ -9,6 +9,10 @@
 - https://learn.microsoft.com/en-us/windows/wsl/tutorials/wsl-database 
 - https://stackoverflow.com/questions/72103302/mysql-installation-on-ubuntu-20-04-error-when-using-mysql-secure-installation 
 - https://stackoverflow.com/questions/64883580/wsl-cant-connect-to-local-mysql-server-through-socket-var-run-mysqld-mysqld
+
+## Start and Restart MySQL
+
+- https://www.tutorialrepublic.com/faq/how-to-start-stop-mysql-server-on-ubuntu.php 
 - start mysql server: sudo service mysql start
 - stop mysql server: sudo service mysql stop
 
