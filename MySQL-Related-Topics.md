@@ -2,7 +2,9 @@
 
 ## Install MySQL
 
-- https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-22-04 
+- (install) https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-22-04 
+- (reset password) https://techvblogs.com/blog/how-to-reset-mysql-root-password-ubuntu
+- (allow local connection) https://phoenixnap.com/kb/access-denied-for-user-root-localhost 
 
 - https://learn.microsoft.com/en-us/windows/wsl/tutorials/wsl-database 
 - https://stackoverflow.com/questions/72103302/mysql-installation-on-ubuntu-20-04-error-when-using-mysql-secure-installation 
