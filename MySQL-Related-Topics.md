@@ -1,3 +1,5 @@
+## The root password should be "9662-PaulWu-5430"
+
 ## Install MySQL
 
 - https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-22-04 
