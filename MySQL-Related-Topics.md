@@ -1,8 +1,9 @@
 ## Install MySQL
 
+- https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-22-04 
+
 - https://learn.microsoft.com/en-us/windows/wsl/tutorials/wsl-database 
 - https://stackoverflow.com/questions/72103302/mysql-installation-on-ubuntu-20-04-error-when-using-mysql-secure-installation 
-- https://www.digitalocean.com/community/tutorials/how-to-install-mysql-on-ubuntu-22-04 
 - https://stackoverflow.com/questions/64883580/wsl-cant-connect-to-local-mysql-server-through-socket-var-run-mysqld-mysqld
 - start mysql server: sudo service mysql start
 - stop mysql server: sudo service mysql stop
