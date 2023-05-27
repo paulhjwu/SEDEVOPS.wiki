@@ -66,7 +66,8 @@
 > ```
 
 - flask db init
-> - After this the migrations folder is created
+> - After this the migrations folder is created,
+> - if the following does not work directly, needs to export FLASK_APP='TheFileThatRunsTheApp.py'
 - flask db migrate -m "my first migration"
 - flask db upgrade
 
