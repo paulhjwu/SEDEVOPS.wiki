@@ -1,6 +1,5 @@
 ##  How to setup git at your local machine
 
-Refer to this [chat](https://chat.openai.com/c/710b925f-ca71-4f9f-8301-5ac1172a4e42).
 Assume you have already git installed in your local computer (vocareum already has git installed)
 
 $ git config --global user.name "Your Name"
@@ -8,6 +7,8 @@ $ git config --global user.email "youremail@example.com"
 
 $ And setup SSH key on the new device using ssh-keygen 
 $ And store it in the Github online repository
+
+Refer to this [chat](https://chat.openai.com/c/710b925f-ca71-4f9f-8301-5ac1172a4e42).
 
 ## If encountering error message such as:
 
@@ -22,7 +23,8 @@ To add github.com to the list of known hosts and so to authenticate it.
 ### When you have an empty directory at your local computer/vocareum.
 
 * git clone git@github.com:paulhjwu/first.git
-* https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository 
+
+Refer to this [github doc](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository).
 
 ### When you have an existing repository (at your local computer/vocareum) that already contain some codes, from the command line
 
