@@ -1,6 +1,7 @@
 ##  How to setup git at your local machine
 
 Refer to this [chat](https://chat.openai.com/c/710b925f-ca71-4f9f-8301-5ac1172a4e42).
+Assume you have already git installed in your local computer (vocareum already has git installed)
 
 $ git config --global user.name "Your Name"
 $ git config --global user.email "youremail@example.com"
@@ -30,7 +31,7 @@ To add github.com to the list of known hosts and so to authenticate it.
 * git commit -m "First Local Commit"
 * git remote add origin git@github.com:paulhjwu/first.git
 * git checkout -b main
-* git pull -u origin main 
+* git pull origin main --allow-unrelated-histories (so to allow readme and local stuff to be merged)
 
 ## You may 'push' an existing folder at your local machine/vocareum to github
 
