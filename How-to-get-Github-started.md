@@ -2,16 +2,21 @@
 
 Assume you have already git installed in your local computer (vocareum already has git installed)
 
-`git config --global user.name "Your Name"`
-$ git config --global user.name "Your Name"
+`$ git config --global user.name "yourname"`
 
-$ git config --global user.email "youremail@example.com"
+`$ git config --global user.email "youremail@example.com"`
 
-$ And setup SSH key on the new device using ssh-keygen 
+`$ ssh-keygen -o"
 
-$ And store it in the Github online repository
+$ And copy the public key from ~/.ssh/rsd_rsa.pub 
 
-Refer to this [chat](https://chat.openai.com/c/710b925f-ca71-4f9f-8301-5ac1172a4e42).
+$ Create a SSH keypair under https://github.com/settings/keys in your account setting by pasting the public key in the key field.
+
+Refer to this [video](https://www.youtube.com/watch?v=Z3ELWci34cM).
+
+<-- Refer to this [chat](https://chat.openai.com/c/710b925f-ca71-4f9f-8301-5ac1172a4e42). -->
+
+
 
 ## If encountering error message such as:
 
