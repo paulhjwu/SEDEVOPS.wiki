@@ -14,7 +14,7 @@ $ Create a SSH keypair under https://github.com/settings/keys in your account se
 
 Refer to this [video](https://www.youtube.com/watch?v=Z3ELWci34cM).
 
-<-- Refer to this [chat](https://chat.openai.com/c/710b925f-ca71-4f9f-8301-5ac1172a4e42). -->
+<!-- Refer to this [chat](https://chat.openai.com/c/710b925f-ca71-4f9f-8301-5ac1172a4e42). -->
 
 
 
