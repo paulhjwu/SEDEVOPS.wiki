@@ -1,6 +1,6 @@
 ##  How to configure git and setup SSH key for syncrhonizing source codes between your local machine and github repository
 
-Assume you have already git installed in your local computer (vocareum already has git installed)
+Assume you already have git command installed in your local Linux/MacOS/WSL computer (vocareum already has git installed)
 
 `$ git config --global user.name "yourname"`
 
