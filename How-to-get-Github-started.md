@@ -2,6 +2,7 @@
 
 Assume you have already git installed in your local computer (vocareum already has git installed)
 
+`git config --global user.name "Your Name"`
 $ git config --global user.name "Your Name"
 
 $ git config --global user.email "youremail@example.com"
