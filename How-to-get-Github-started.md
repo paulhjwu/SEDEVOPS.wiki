@@ -6,11 +6,11 @@ Assume you have already git installed in your local computer (vocareum already h
 
 `$ git config --global user.email "youremail@example.com"`
 
-`$ ssh-keygen -o"
+`$ ssh-keygen -o`
 
-$ And copy the public key from ~/.ssh/rsd_rsa.pub 
+$ Copy the public key from ~/.ssh/rsd_rsa.pub 
 
-$ Create a SSH keypair under https://github.com/settings/keys in your account setting by pasting the public key in the key field.
+$ Paste the public key in the key field by creating a SSH keypair under https://github.com/settings/keys in your account setting
 
 Refer to this [video](https://www.youtube.com/watch?v=Z3ELWci34cM).
 
