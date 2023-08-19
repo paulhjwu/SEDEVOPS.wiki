@@ -17,15 +17,6 @@ Refer to this [video](https://www.youtube.com/watch?v=Z3ELWci34cM).
 <!-- Refer to this [chat](https://chat.openai.com/c/710b925f-ca71-4f9f-8301-5ac1172a4e42). -->
 
 
-
-## If encountering error message such as:
-
-The authenticity of host 'github.com' can't be establish, remember to run:
-
-$ ssh -T git@github.com
-
-To add github.com to the list of known hosts and so to authenticate it.
-
 ## You may first initiate repository in your github account, assumed it is called "first.git"
 
 ### When you have an empty directory at your local computer/vocareum.
@@ -52,6 +43,14 @@ Refer to this [github doc](https://docs.github.com/en/repositories/creating-and-
 * git branch -M main
 * git remote add origin git@github.com:paulhjwu/first.git
 * git push -u origin main
+
+## If encountering error message such as:
+
+The authenticity of host 'github.com' can't be establish, remember to run:
+
+$ ssh -T git@github.com
+
+To add github.com to the list of known hosts and so to authenticate it.
 
 ##  Installing sourcetree
 
