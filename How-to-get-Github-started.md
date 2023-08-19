@@ -8,9 +8,9 @@ Assume you have already git installed in your local computer (vocareum already h
 
 `$ ssh-keygen -o`
 
-$ Copy the public key from ~/.ssh/rsd_rsa.pub 
+* Copy the public key from ~/.ssh/rsd_rsa.pub 
 
-$ Paste the public key in the key field by creating a SSH keypair under https://github.com/settings/keys in your account setting
+* Paste the public key in the key field by creating a SSH keypair under https://github.com/settings/keys in your account setting
 
 Refer to this [video](https://www.youtube.com/watch?v=Z3ELWci34cM).
 
@@ -21,34 +21,34 @@ Refer to this [video](https://www.youtube.com/watch?v=Z3ELWci34cM).
 
 ### When you have an empty directory at your local computer/vocareum.
 
-* git clone git@github.com:paulhjwu/first.git
+`git clone git@github.com:paulhjwu/first.git`
 
 Refer to this [github doc](https://docs.github.com/en/repositories/creating-and-managing-repositories/cloning-a-repository).
 
 ### When you have an existing repository (at your local computer/vocareum) that already contain some codes, from the command line
 
-* git init
-* git add .
-* git commit -m "First Local Commit"
-* git remote add origin git@github.com:paulhjwu/first.git
-* git checkout -b main
-* git pull origin main --allow-unrelated-histories (so to allow readme and local stuff to be merged)
+`git init`
+`git add .`
+`git commit -m "First Local Commit"`
+`git remote add origin git@github.com:paulhjwu/first.git`
+`git checkout -b main`
+`git pull origin main --allow-unrelated-histories` (so to allow readme and local stuff to be merged)
 
 ## You may 'push' an existing folder at your local machine/vocareum to github
 
-* echo "# first" >> README.md
-* git init
-* git add README.md
-* git commit -m "first commit"
-* git branch -M main
-* git remote add origin git@github.com:paulhjwu/first.git
-* git push -u origin main
+`echo "# first" >> README.md`
+`git init`
+`git add README.md`
+`git commit -m "first commit"`
+`git checkout -b main`
+`git remote add origin git@github.com:paulhjwu/first.git`
+`git push -u origin main`
 
 ## If encountering error message such as:
 
 The authenticity of host 'github.com' can't be establish, remember to run:
 
-$ ssh -T git@github.com
+`ssh -T git@github.com`
 
 To add github.com to the list of known hosts and so to authenticate it.
 
