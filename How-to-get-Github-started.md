@@ -28,20 +28,31 @@ Refer to this [github doc](https://docs.github.com/en/repositories/creating-and-
 ### When you have an existing repository (at your local computer/vocareum) that already contain some codes, from the command line
 
 `git init`
+
 `git add .`
+
 `git commit -m "First Local Commit"`
+
 `git remote add origin git@github.com:paulhjwu/first.git`
+
 `git checkout -b main`
+
 `git pull origin main --allow-unrelated-histories` (so to allow readme and local stuff to be merged)
 
 ## You may 'push' an existing folder at your local machine/vocareum to github
 
 `echo "# first" >> README.md`
+
 `git init`
+
 `git add README.md`
+
 `git commit -m "first commit"`
+
 `git checkout -b main`
+
 `git remote add origin git@github.com:paulhjwu/first.git`
+
 `git push -u origin main`
 
 ## If encountering error message such as:
