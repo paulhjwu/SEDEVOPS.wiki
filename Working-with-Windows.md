@@ -4,4 +4,4 @@
 
 * https://learning.oreilly.com/videos/selenium-python-automation/9781800567733/9781800567733-video2_1/ 
 
-* `pip install selenium` and 'pip show selenium` to find out where is selenium installed
+* `pip install selenium` and `pip show selenium` to find out where is selenium installed
