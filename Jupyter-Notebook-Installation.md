@@ -1,18 +1,23 @@
 Using virtualenvs:
 
 Activate the virtualenv: Open a terminal window and activate the virtualenv that contains the desired Python installation. For example, to activate a virtualenv named venv, use the following command:
+
 `Bash
 `
 `source venv/bin/activate`
 
 Use code with caution. [Learn more](https://bard.google.com/faq#coding)
 Install ipykernel: Ensure that the ipykernel package is installed in the active virtualenv. If not, install it using the following command:
+
 `Bash`
 `pip install ipykernel`
+
 Use code with caution. [Learn more](https://bard.google.com/faq#coding)
 Install the kernel spec: Install the kernel spec for the activated virtualenv using the following command:
-Bash
+
+`Bash`
 `python -m ipykernel install --user`
+
 Use code with caution. [Learn more](https://bard.google.com/faq#coding)
 This will create a kernel spec file in the user's kernelspec directory, which allows Jupyter Notebook to recognize the virtualenv's Python installation as a viable kernel.
 
