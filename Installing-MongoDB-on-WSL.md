@@ -1,6 +1,6 @@
 ## Reference
 
-https://dev.to/seanwelshbrown/installing-mongodb-on-windows-subsystem-for-linux-wsl-2-19m9 
+https://dev.to/arielro85/install-mongodb-on-wsl2-and-ubuntu2204-33j4
 
 ## If something does not work may need consult this one:
 
