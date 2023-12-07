@@ -10,8 +10,8 @@ Activate the virtualenv: Open a terminal window and activate the virtualenv that
 Use code with caution. [Learn more](https://bard.google.com/faq#coding)
 Install ipykernel: Ensure that the ipykernel package is installed in the active virtualenv. If not, install it using the following command:
 <br/>
-`Bash`
-`pip install ipykernel`
+``Bash``
+``pip install ipykernel``
 <br/>
 Use code with caution. [Learn more](https://bard.google.com/faq#coding)
 Install the kernel spec: Install the kernel spec for the activated virtualenv using the following command:
