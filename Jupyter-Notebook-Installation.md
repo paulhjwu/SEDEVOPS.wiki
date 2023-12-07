@@ -1,4 +1,4 @@
-# Using virtualenvs:
+# **Using virtualenvs:**
 
 ## Activate the virtualenv: Open a terminal window and activate the virtualenv that contains the desired Python installation. For example, to activate a virtualenv named venv, use the following command:
 
