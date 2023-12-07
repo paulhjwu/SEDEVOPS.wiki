@@ -1,19 +1,24 @@
 # **Using virtualenvs:**
 
-## Activate the virtualenv: Open a terminal window and activate the virtualenv that contains the desired Python installation. For example, to activate a virtualenv named venv, use the following command:
+## Activate the virtualenv: 
+
+Open a terminal window and activate the virtualenv that contains the desired Python installation. For example, to activate a virtualenv named venv, use the following command:
 
 `Bash Source venv/bin/activate`
 
 Use code with caution. [Learn more](https://bard.google.com/faq#coding)
 
-## Install ipykernel: Ensure that the ipykernel package is installed in the active virtualenv. If not, install it using the following command:
+## Install ipykernel: 
 
+Ensure that the ipykernel package is installed in the active virtualenv. If not, install it using the following command:
 
 `Bash pip install ipykernel`
 
 Use code with caution. [Learn more](https://bard.google.com/faq#coding)
 
-## Install the kernel spec: Install the kernel spec for the activated virtualenv using the following command:
+## Install the kernel spec: 
+
+Install the kernel spec for the activated virtualenv using the following command:
 
 `Bash python -m ipykernel install --user`
 
