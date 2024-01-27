@@ -66,4 +66,9 @@ To add github.com to the list of known hosts and so to authenticate it.
 ##  Installing sourcetree
 
 https://www.sourcetreeapp.com/ 
- 
+
+## References:
+
+* For interacting local change not tracked
+
+https://stackoverflow.com/questions/4157189/how-to-git-pull-while-ignoring-local-changes 
