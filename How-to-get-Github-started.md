@@ -67,6 +67,11 @@ To add github.com to the list of known hosts and so to authenticate it.
 
 https://www.sourcetreeapp.com/ 
 
+##  How to setup ssh keys for git clone
+
+* https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
+* https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
+
 ## References:
 
 * For interacting local change not tracked
