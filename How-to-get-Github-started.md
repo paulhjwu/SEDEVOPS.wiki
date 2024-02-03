@@ -72,6 +72,14 @@ https://www.sourcetreeapp.com/
 * https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent
 * https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account
 
+##  How to create a replicate of a repository
+
+* `git clone --bare git@github.com:paulhjwu/staycationX.git`
+* `cd staycationX.git`
+* `git push --mirror git@github.com:paulhjwu/stayZ.git` (push to new repository)
+* `cd ..`
+* `rm -fr staycationX.git`
+
 ## References:
 
 * For interacting local change not tracked
